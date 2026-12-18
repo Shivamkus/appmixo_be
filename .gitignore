@@ -1,0 +1,21 @@
+# Dependencies
+node_modules/
+.pnpm-store/
+.yarn/*
+!.yarn/patches
+!.yarn/plugins
+!.yarn/releases
+!.yarn/sdks
+!.yarn/versions
+
+# TypeScript & Build Outputs
+dist/
+build/
+out/
+lib/
+*.tsbuildinfo
+
+# Environment Variables
+.env
+.env.*
+!.env.example
