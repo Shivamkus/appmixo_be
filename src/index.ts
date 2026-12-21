@@ -23,6 +23,10 @@ app.use(
   }),
 );
 
+app.get('/health', (req, res) => {
+  return res.status(200).json({message: 'server is healthy', date: new Date().toISOString()})
+})
+
 app.use("/api/v1", router);
 // await insertRooms();
 
